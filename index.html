@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AcadTracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>AcadTracker – Student Academic Manager</h1>
+
+<div>
+    <h2>Add Study Data</h2>
+    Subject:
+    <input type="text" id="subject">
+
+    Study Hours:
+    <input type="number" id="hours">
+
+    Date:
+    <input type="date" id="date">
+
+    <button onclick="addStudy()">Add Study Data</button>
+</div>
+
+<div>
+    <h2>Progress Chart</h2>
+    <canvas id="barChart"></canvas>
+</div>
+
+<div>
+    <h2>Add Exam</h2>
+    Subject:
+    <input type="text" id="examSubject">
+
+    Exam Date:
+    <input type="date" id="examDate">
+
+    <button onclick="addExam()">Add Exam</button>
+
+    <p id="examReminder"></p>
+</div>
+<div>
+    <h2>Weekly Timetable</h2>
+
+    Subject:
+    <input type="text" id="ttSubject">
+
+    Day:
+    <select id="day">
+        <option>Monday</option>
+        <option>Tuesday</option>
+        <option>Wednesday</option>
+        <option>Thursday</option>
+        <option>Friday</option>
+    </select>
+
+    Start Time:
+    <input type="time" id="startTime">
+
+    End Time:
+    <input type="time" id="endTime">
+
+    <button onclick="addTimetable()">Add Timetable</button>
+
+    <table id="timetableTable">
+        <tr>
+            <th>Subject</th>
+            <th>Day</th>
+            <th>Start</th>
+            <th>End</th>
+        </tr>
+    </table>
+</div>
+<div>
+    <h2>Check Free Time</h2>
+
+    Day:
+    <select id="checkDay">
+        <option>Monday</option>
+        <option>Tuesday</option>
+        <option>Wednesday</option>
+        <option>Thursday</option>
+        <option>Friday</option>
+    </select>
+
+    Time:
+    <input type="time" id="checkTime">
+
+    <button onclick="checkFreeTime()">Check Availability</button>
+
+    <h3 id="availabilityResult"></h3>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
